@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=grok-bot
-pkgver=1.3.0
+pkgver=1.6.0
 pkgrel=1
 pkgdesc="Grok Bot desktop coding agent"
 arch=(x86_64)
@@ -15,9 +15,9 @@ provides=(sand)
 conflicts=(grok-bot-bin sand)
 replaces=(grok-bot-bin sand)
 options=(!strip !debug)
-_commit=bfb372966cec77c6ec2750957965f2a2268da17d
+_commit=ac942b3e91e8891c45b496c5a401c5be5ca37abd
 source_x86_64=("grok-bot-${pkgver}-amd64.deb::https://downloads.cursor.com/grokbot/stable/${_commit}/linux/x64/grok-bot_${pkgver}_amd64.deb")
-sha256sums_x86_64=('87b046b6e4126c3eb466df59135b59c8efbb5f9f10e0de548f0d65ec8ac55528')
+sha256sums_x86_64=('578f07267c0f071ba19cf031b2cfeb3bb3ce88b4bd3843415b0cb4040c2152d8')
 
 package() {
   bsdtar -xf "$srcdir"/data.tar.* -C "$pkgdir"
