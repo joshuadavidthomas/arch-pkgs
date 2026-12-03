@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=shellcheck
-pkgver=0.11.0
+pkgver=0.12.0
 pkgrel=1
 pkgdesc="Static analysis tool for shell scripts (prebuilt upstream binary)"
 arch=(x86_64)
@@ -11,7 +11,7 @@ conflicts=(shellcheck-bin)
 replaces=(shellcheck-bin)
 options=(!strip !debug)
 source_x86_64=("https://github.com/koalaman/shellcheck/releases/download/v${pkgver}/shellcheck-v${pkgver}.linux.x86_64.tar.xz")
-sha256sums_x86_64=('8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198')
+sha256sums_x86_64=('28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754')
 
 package() {
   install -Dm755 "$srcdir/shellcheck-v${pkgver}/shellcheck" "$pkgdir/usr/bin/shellcheck"
