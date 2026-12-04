@@ -1,6 +1,6 @@
 pkgbase = crush
 	pkgdesc = Glamourous AI coding agent for your favourite terminal
-	pkgver = 0.104.0
+	pkgver = 0.105.0
 	pkgrel = 1
 	url = https://github.com/charmbracelet/crush
 	arch = x86_64
@@ -9,7 +9,7 @@ pkgbase = crush
 	replaces = crush-bin
 	options = !strip
 	options = !debug
-	source_x86_64 = crush_0.104.0_Linux_x86_64.tar.gz::https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Linux_x86_64.tar.gz
-	sha256sums_x86_64 = e18659eaa503183c8e9bb30931c493d0384dd28a0b18c644e38313507bc2a405
+	source_x86_64 = crush_0.105.0_Linux_x86_64.tar.gz::https://github.com/charmbracelet/crush/releases/download/v0.105.0/crush_0.105.0_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 6ead7a88f2e947213ce80e4cbd3fe39bfabf30de28c1244d81ac05bd38f2e1ad
 
 pkgname = crush
