@@ -1,6 +1,6 @@
 pkgbase = claude-desktop
 	pkgdesc = Desktop application for Claude.ai
-	pkgver = 18.19841.1
+	pkgver = 18.35363.2
 	pkgrel = 1
 	url = https://claude.ai/download
 	install = claude-desktop.install
@@ -33,7 +33,7 @@ pkgbase = claude-desktop
 	replaces = claude-desktop-bin
 	options = !strip
 	options = !debug
-	source = claude-desktop-18.19841.1-amd64.deb::https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.19841.1_amd64.deb
-	sha256sums = e286a4897154b8703ff3ff82cba09a40cf9ec8a8097064b06a15cea9f4e24959
+	source = claude-desktop-18.35363.2-amd64.deb::https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.35363.2_amd64.deb
+	sha256sums = 524f1235f3d5b49bcd7351569def75c5744155d81db4f1c2d05c42e94f40ea40
 
 pkgname = claude-desktop
