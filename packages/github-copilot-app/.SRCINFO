@@ -1,6 +1,6 @@
 pkgbase = github-copilot-app
 	pkgdesc = GitHub Copilot desktop application
-	pkgver = 1.6.1
+	pkgver = 1.6.2
 	pkgrel = 1
 	url = https://github.com/github/app
 	arch = x86_64
@@ -14,9 +14,9 @@ pkgbase = github-copilot-app
 	options = !strip
 	options = !debug
 	options = !emptydirs
-	source = github-copilot-app-LICENSE-1.6.1::https://raw.githubusercontent.com/github/app/v1.6.1/License.md
+	source = github-copilot-app-LICENSE-1.6.2::https://raw.githubusercontent.com/github/app/v1.6.2/License.md
 	sha256sums = eabc2f07ec11338d4c6bd732b5975798ca98b3dd50abf6c520f2dc54215bc7d7
-	source_x86_64 = github-copilot-app-1.6.1.deb::https://github.com/github/app/releases/download/v1.6.1/GitHub-Copilot-linux-x64.deb
-	sha256sums_x86_64 = 02bb9c16d310221d102ecb86079a051651ccc63a0fddea105d7a940c38a9f844
+	source_x86_64 = github-copilot-app-1.6.2.deb::https://github.com/github/app/releases/download/v1.6.2/GitHub-Copilot-linux-x64.deb
+	sha256sums_x86_64 = 954808a851989d562ddb23a34612a6ecd51894f460140d6012dd592948f6311b
 
 pkgname = github-copilot-app
