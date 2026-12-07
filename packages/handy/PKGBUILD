@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=handy
-pkgver=0.10.2
+pkgver=0.10.3
 pkgrel=1
 pkgdesc="Free, open source, cross-platform speech-to-text application"
 arch=(x86_64)
@@ -15,7 +15,7 @@ replaces=(handy-bin)
 options=(!strip !debug)
 source_x86_64=("handy-${pkgver}.deb::https://github.com/cjpais/Handy/releases/download/v${pkgver}/Handy_${pkgver}_amd64.deb"
                "handy-LICENSE-${pkgver}::https://raw.githubusercontent.com/cjpais/Handy/refs/tags/v${pkgver}/LICENSE")
-sha256sums_x86_64=('b0068b6b8971a7842a0362d7adefda7a491a208605067ee3bf1711758200a5b4'
+sha256sums_x86_64=('13e50de3a4dd43b91742659d332f3797bf365169444826bc7c0e7fc192c3550e'
                    '3564e8ec14055ed54f896e8660a62627ea4fc3a1b64f72b798593df00e1f4edc')
 
 package() {
