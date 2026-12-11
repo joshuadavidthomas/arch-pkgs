@@ -1,6 +1,6 @@
 pkgbase = chatgpt-desktop
 	pkgdesc = Official ChatGPT desktop application with Codex
-	pkgver = 26.1204.51411
+	pkgver = 26.1209.21633
 	pkgrel = 1
 	url = https://developers.openai.com/codex/app
 	arch = x86_64
@@ -43,13 +43,13 @@ pkgbase = chatgpt-desktop
 	optdepends = kde-cli-tools: Plasma trash support
 	optdepends = org.freedesktop.secrets: secure credential storage
 	optdepends = pipewire: WebRTC screen sharing under Wayland
-	provides = chatgpt=26.1204.51411
+	provides = chatgpt=26.1209.21633
 	conflicts = chatgpt
-	noextract = chatgpt-26.1204.51411.deb
+	noextract = chatgpt-26.1209.21633.deb
 	options = !strip
 	options = !debug
 	backup = etc/apparmor.d/chatgpt
-	source_x86_64 = chatgpt-26.1204.51411.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_amd64.deb
-	sha256sums_x86_64 = cdff488cc528d4ddcf74356d5a809ddd139e8e8d8b7f4cce3e309a439c553871
+	source_x86_64 = chatgpt-26.1209.21633.deb::https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.21633_amd64.deb
+	sha256sums_x86_64 = 6c77f91499b4c264a414bee114ab697880a8491c9629556bc29483ed2148ea8b
 
 pkgname = chatgpt-desktop
