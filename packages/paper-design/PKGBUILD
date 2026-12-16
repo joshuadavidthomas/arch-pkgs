@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=paper-design
-pkgver=0.5.19
+pkgver=0.5.20
 pkgrel=1
 pkgdesc="A collaborative design tool built on web standards with agent integration"
 arch=(x86_64)
@@ -25,8 +25,8 @@ provides=(paper-desktop)
 options=(!strip !debug)
 source=("paper-design-${pkgver}.deb::https://download.paper.design/linux/deb"
         "paper-design-LICENSE-${pkgver}::https://paper.design/legal/tos")
-sha256sums=('1c9b46f96021f339b6b55e068d68d726f213edac3d2dbdc83fc814df8bbb307f'
-            '7464ebf56d6aff843c1cd41dbccb424f6609ce0d703debb9aeb23aae11585a88')
+sha256sums=('81f3c2a4666597cbff7280db91e7908ab720d1fbc0220c2e50a30d5f515b58e2'
+            '8dba8e2a179b2596f732decd3dab3c56db17d82e659db841911a306ed3518a4b')
 
 prepare() {
   local control=("$srcdir"/control.tar.*)
