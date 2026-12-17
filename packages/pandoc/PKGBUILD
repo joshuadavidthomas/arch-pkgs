@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=pandoc
-pkgver=3.14
+pkgver=3.15
 pkgrel=1
 pkgdesc="Universal markup converter (prebuilt upstream binary)"
 arch=(x86_64)
@@ -12,7 +12,7 @@ conflicts=(pandoc-cli pandoc-bin)
 replaces=(pandoc-bin)
 options=(!strip !debug)
 source_x86_64=("https://github.com/jgm/pandoc/releases/download/${pkgver}/pandoc-${pkgver}-linux-amd64.tar.gz")
-sha256sums_x86_64=('c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8')
+sha256sums_x86_64=('b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac')
 
 package() {
   cd "$srcdir/pandoc-$pkgver"
