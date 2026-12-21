@@ -1,6 +1,6 @@
 pkgbase = teams-for-linux
 	pkgdesc = Unofficial Microsoft Teams client built with Electron
-	pkgver = 2.35.0
+	pkgver = 2.35.1
 	pkgrel = 1
 	url = https://github.com/IsmaelMartinez/teams-for-linux
 	arch = x86_64
@@ -12,7 +12,7 @@ pkgbase = teams-for-linux
 	replaces = teams-for-linux-bin
 	options = !strip
 	options = !debug
-	source_x86_64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_amd64.deb
-	sha256sums_x86_64 = ff3ad43e1c0ddacc65e4f38c0bec6aef6bc584c6ffe17fa4dd42422bc54e1ee3
+	source_x86_64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_amd64.deb
+	sha256sums_x86_64 = 93b9f12fb9d49f4b7aee9bf631cd2ca0973b93fe27a6b6b13a4fe7d969a20722
 
 pkgname = teams-for-linux
