@@ -2,7 +2,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=codiff
-pkgver=2.5.2
+pkgver=2.6.0
 pkgrel=1
 pkgdesc="A beautiful, minimal, local diff viewer for reviewing staged and unstaged Git changes before committing"
 arch=(x86_64)
@@ -26,7 +26,7 @@ options=(!strip !debug)
 source=("codiff-LICENSE-${pkgver}::https://raw.githubusercontent.com/nkzw-tech/codiff/v${pkgver}/LICENSE")
 source_x86_64=("codiff_${pkgver}_amd64.deb::https://github.com/nkzw-tech/codiff/releases/download/v${pkgver}/codiff_${pkgver}_amd64.deb")
 sha256sums=('abfd51541fe9d678a59d39a26dc132b1a5a2432b072bf17e17769289873ea5aa')
-sha256sums_x86_64=('a5f4942a28fc90b54c99e1d6c0a4081bf0989ba7567432510d786dadfd26fc19')
+sha256sums_x86_64=('2c87c7f792a9b9297d78da5231de0f29019c906f644e4aa8334ca1d27de31d25')
 
 package() {
   cd "$srcdir"
