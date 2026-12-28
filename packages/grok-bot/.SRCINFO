@@ -1,6 +1,6 @@
 pkgbase = grok-bot
 	pkgdesc = Grok Bot desktop coding agent
-	pkgver = 1.15.1
+	pkgver = 1.16.0
 	pkgrel = 1
 	url = https://x.ai/bot
 	arch = x86_64
@@ -42,7 +42,7 @@ pkgbase = grok-bot
 	replaces = sand
 	options = !strip
 	options = !debug
-	source_x86_64 = grok-bot-1.15.1-amd64.deb::https://downloads.cursor.com/grokbot/stable/09441e5c0e28313d0bb280cd4c7a2658e9d1916b/linux/x64/grok-bot_1.15.1_amd64.deb
-	sha256sums_x86_64 = b45cc135f86662a7bd56902135ed4c15b3183a482268bd23524ce1258609f740
+	source_x86_64 = grok-bot-1.16.0-amd64.deb::https://downloads.cursor.com/grokbot/stable/8b9b7c38bb27eb38f9da586a5eadc449e23b2b12/linux/x64/grok-bot_1.16.0_amd64.deb
+	sha256sums_x86_64 = 2a36cd7c68dc5258a3bf36dab5f6ed8d878b59ad7b60c5440cb5fcf9aae3c15c
 
 pkgname = grok-bot
