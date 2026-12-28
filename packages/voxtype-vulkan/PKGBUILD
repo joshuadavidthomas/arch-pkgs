@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=voxtype-vulkan
-pkgver=1.4.4
+pkgver=1.4.5
 pkgrel=1
 pkgdesc="Push-to-talk voice-to-text for Linux (Vulkan GPU acceleration)"
 arch=(x86_64)
@@ -48,13 +48,13 @@ source=("voxtype-$pkgver-vulkan::$_github/voxtype-$pkgver-linux-x86_64-vulkan"
         "quickshell-voxtype-shared-StateReader-$pkgver.qml::$_raw/quickshell/voxtype-shared/StateReader.qml"
         "quickshell-voxtype-shared-AudioBridge-$pkgver.qml::$_raw/quickshell/voxtype-shared/AudioBridge.qml"
         "quickshell-voxtype-shared-qmldir-$pkgver::$_raw/quickshell/voxtype-shared/qmldir")
-sha256sums=('3b070d086b34eb77109fbc6d11d83130f21472042df28e378cc9fc4bb954e7d2'
-            '12d2f097bd3272d087aa9f222b2e0c968af83bb2d5621f41e5fbca04b5d27b6c'
-            '0948601d5511ec281d21f4757e30eb4e29d800cea0ab7fb6481c043621d9976e'
-            '2f9b1580c7117cefb6b48b913117772bd144ec0ca393b8903013384b317e7038'
-            '8d9891fce4b502044fb0e29d6b41d883ea02f9d4828daf8c166694f76f09ed93'
+sha256sums=('3ca1f0619bb86dcdb23b190a1cd391327d97fa4e96073eeaea512fab573bf4d8'
+            '818ad7f5d935c5908ddb896e4eaf8c22f8d427a665fdbe3861b87df7101a9e7b'
+            'dae10f0b89457d9dc44a261b84039c68892eadcb845bcc6b071f71439c3ca51c'
+            'ebff50d8d6dcc14499202e25e3e4ced311edb8f3e9fd74ef0afbe7522165e9b6'
+            '0e72b32a54b46ec04cbfc6cbef4f4c1d412b208550f391c8cde09b89abd7a5d0'
             '6892f308ad2d79476c32bfa9e4365fcbd29f6211932e7bb215c56a331b10d73c'
-            '6cd17bf6ee7b715005c3bb01f2304e98fa0e006d6c2c0be7fe2a88a5f302119a'
+            'ed4d4ce445e684a82ef4ad10641248ab9fb6d62665dd7ee12c2e84c509f446a7'
             '3cb6e657de4b3fbad4df61e031a44bd757bfe2da15d7b9946116549adf3f76c2'
             'e37d12dc953d66c435502119f71150f5d1618274ccf4475d8a78a2cf05cdcd95'
             '8018df5031cda5a8c24b06b683e049b7293d7ac008a9e7e3656c39ba14f836d5'
