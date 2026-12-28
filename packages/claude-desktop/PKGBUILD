@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=claude-desktop
-pkgver=20.3155.1
+pkgver=20.3155.2
 pkgrel=1
 pkgdesc="Desktop application for Claude.ai"
 arch=(x86_64)
@@ -40,7 +40,7 @@ options=(!strip !debug)
 install=claude-desktop.install
 _deb_arch=amd64
 source=("${pkgname}-${pkgver}-${_deb_arch}.deb::https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_${pkgver}_${_deb_arch}.deb")
-sha256sums=('b4182c37a38a98a48b48e0d578f4a5af97ec6994f9dc590a3487ee0ec4276a82')
+sha256sums=('e99991bef3885b50237c0abd65259d2c501f1d4f86638efc708320f0e9dbcdd0')
 
 package() {
   cd "$srcdir"
