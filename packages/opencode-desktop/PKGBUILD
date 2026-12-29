@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=opencode-desktop
-pkgver=2.6.7
+pkgver=2.7.0
 pkgrel=1
 pkgdesc="OpenCode desktop client"
 arch=(x86_64)
@@ -16,7 +16,7 @@ options=(!strip !debug)
 source=("opencode-desktop-LICENSE-${pkgver}::https://raw.githubusercontent.com/anomalyco/opencode/v${pkgver}/LICENSE")
 source_x86_64=("opencode-desktop-${pkgver}-linux-amd64.deb::https://github.com/anomalyco/opencode/releases/download/v${pkgver}/opencode-desktop-linux-amd64.deb")
 sha256sums=('625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b')
-sha256sums_x86_64=('f328f3c9c6653a03705f5e2eb962e98198183f3320816abe133cd9c8b94b0d0e')
+sha256sums_x86_64=('91dabb70d54d4887b5c7f693d7dcdf5ecae32eb41dcb1ee5bc9e5fbbcd4bfc77')
 
 package() {
   bsdtar -xf "$srcdir"/data.tar.* -C "$pkgdir"
