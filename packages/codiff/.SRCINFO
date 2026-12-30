@@ -1,6 +1,6 @@
 pkgbase = codiff
 	pkgdesc = A beautiful, minimal, local diff viewer for reviewing staged and unstaged Git changes before committing
-	pkgver = 2.6.1
+	pkgver = 2.6.2
 	pkgrel = 1
 	url = https://codiff.dev
 	arch = x86_64
@@ -19,9 +19,9 @@ pkgbase = codiff
 	replaces = codiff-bin
 	options = !strip
 	options = !debug
-	source = codiff-LICENSE-2.6.1::https://raw.githubusercontent.com/nkzw-tech/codiff/v2.6.1/LICENSE
+	source = codiff-LICENSE-2.6.2::https://raw.githubusercontent.com/nkzw-tech/codiff/v2.6.2/LICENSE
 	sha256sums = abfd51541fe9d678a59d39a26dc132b1a5a2432b072bf17e17769289873ea5aa
-	source_x86_64 = codiff_2.6.1_amd64.deb::https://github.com/nkzw-tech/codiff/releases/download/v2.6.1/codiff_2.6.1_amd64.deb
-	sha256sums_x86_64 = 330b0b257c77ed9f89559047d396fa853a9ef62894a2f1554121d7f44914b0c4
+	source_x86_64 = codiff_2.6.2_amd64.deb::https://github.com/nkzw-tech/codiff/releases/download/v2.6.2/codiff_2.6.2_amd64.deb
+	sha256sums_x86_64 = 492fdc9c96e89a07ccf36397441d50a53f86eaeadbbcc0188403c113cad612f4
 
 pkgname = codiff
