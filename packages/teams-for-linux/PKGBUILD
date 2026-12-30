@@ -1,7 +1,7 @@
 # Maintainer: Josh Thomas <josh@joshthomas.dev>
 
 pkgname=teams-for-linux
-pkgver=2.36.0
+pkgver=2.37.0
 pkgrel=1
 pkgdesc="Unofficial Microsoft Teams client built with Electron"
 arch=(x86_64)
@@ -12,7 +12,7 @@ conflicts=(teams-for-linux-bin)
 replaces=(teams-for-linux-bin)
 options=(!strip !debug)
 source_x86_64=("https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v${pkgver}/teams-for-linux_${pkgver}_amd64.deb")
-sha256sums_x86_64=('c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f')
+sha256sums_x86_64=('f7ccd47c414c32a06525d19bd943e90acf393b1ca887002a733b119fa7db5888')
 
 package() {
   bsdtar -xf "$srcdir"/data.tar.* -C "$pkgdir"
