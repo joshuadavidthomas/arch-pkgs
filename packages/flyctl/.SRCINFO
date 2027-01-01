@@ -1,6 +1,6 @@
 pkgbase = flyctl
 	pkgdesc = Command line tools for fly.io services
-	pkgver = 0.5.45
+	pkgver = 0.5.46
 	pkgrel = 1
 	url = https://fly.io
 	arch = x86_64
@@ -9,7 +9,7 @@ pkgbase = flyctl
 	replaces = flyctl-bin
 	options = !strip
 	options = !debug
-	source_x86_64 = flyctl_0.5.45_Linux_x86_64.tar.gz::https://github.com/superfly/flyctl/releases/download/v0.5.45/flyctl_0.5.45_Linux_x86_64.tar.gz
-	sha256sums_x86_64 = e0085b27f106b814b3a11105619212332db7afd5c5e707e91906cbc0dddc24f5
+	source_x86_64 = flyctl_0.5.46_Linux_x86_64.tar.gz::https://github.com/superfly/flyctl/releases/download/v0.5.46/flyctl_0.5.46_Linux_x86_64.tar.gz
+	sha256sums_x86_64 = 9529fcc05a0538c3020273945435e963c912160e62e1cff485be68d4b44a074f
 
 pkgname = flyctl
